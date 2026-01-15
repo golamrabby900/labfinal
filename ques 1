@@ -1,0 +1,25 @@
+java
+public class ReverseArray {
+    public static void reverse(float[] arr) {
+        int i;
+        float temp;
+
+        for (i = 0; i < arr.length / 2; i++) {
+            temp = arr[i];
+            arr[i] = arr[arr.length - 1 - i];
+            arr[arr.length - 1 - i] = temp;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        float[] arr = {5.8f, 2.6f, 9.0f, 3.4f, 7.1f};
+
+        reverse(arr);
+
+        System.out.println("Reversed array:");
+        for (float value : arr) {
+            System.out.print(value + " ");
+        }
+    }
+}
